@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "filesystem-protected": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "agent-gate",
+        "start",
+        "--policy",
+        "/ABSOLUTE/PATH/TO/policy.yaml",
+        "--server",
+        "filesystem",
+        "--",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/tmp"
+      ]
+    }
+  }
+}

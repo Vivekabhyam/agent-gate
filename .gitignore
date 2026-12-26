@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local runtime state & audit logs
+*.db
+*.db-shm
+*.db-wal
+.agent-gate/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+policy.local.yaml
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

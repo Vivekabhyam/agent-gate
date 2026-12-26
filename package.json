@@ -1,0 +1,54 @@
+{
+  "name": "agent-gate",
+  "version": "0.1.0",
+  "description": "Zero-dependency local MCP firewall, cost cap, and human-in-the-loop approval proxy for AI agents.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "bin": {
+    "agent-gate": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "policy.example.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "security",
+    "firewall",
+    "proxy",
+    "guardrails",
+    "human-in-the-loop",
+    "audit-log"
+  ],
+  "dependencies": {
+    "yaml": "^2.7.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}

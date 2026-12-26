@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "postgres-protected": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "agent-gate",
+        "start",
+        "--policy",
+        "./policy.yaml",
+        "--server",
+        "postgres",
+        "--slack-webhook",
+        "${AGENT_GATE_SLACK_WEBHOOK}",
+        "--",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://user:pass@localhost/mydb"
+      ]
+    }
+  }
+}
