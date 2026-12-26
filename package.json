@@ -1,5 +1,5 @@
 {
-  "name": "agent-gate",
+  "name": "@vivekabhyam/agent-gate",
   "version": "0.1.0",
   "description": "Zero-dependency local MCP firewall, cost cap, and human-in-the-loop approval proxy for AI agents.",
   "type": "module",
