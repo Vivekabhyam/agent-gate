@@ -5,6 +5,7 @@
 ![License: Apache-2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 ![Node: >=20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)
 ![Zero Native Deps](https://img.shields.io/badge/native%20deps-none-success.svg)
+[![npm](https://img.shields.io/npm/v/@vivekabhyam/agent-gate)](https://www.npmjs.com/package/@vivekabhyam/agent-gate)
 
 Stop runaway agent loops, accidental `DROP TABLE` queries, and surprise API bills **before they execute**—without modifying a single line of your MCP server.
 
@@ -40,7 +41,7 @@ node dist/cli.js logs --limit 20
 node dist/cli.js logs --action denied --format csv > audit.csv
 ```
 
-Once published to npm, replace `node dist/cli.js` with `npx agent-gate`.
+Once published to npm, replace `node dist/cli.js` with `npx @vivekabhyam/agent-gate`.
 
 ---
 
@@ -59,7 +60,7 @@ Example wrapper:
     "postgres-protected": {
       "command": "npx",
       "args": [
-        "-y", "agent-gate", "start",
+        "-y", "@vivekabhyam/agent-gate", "start",
         "--policy", "/ABSOLUTE/PATH/TO/policy.yaml",
         "--server", "postgres",
         "--",
@@ -142,6 +143,10 @@ GitHub Actions (`.github/workflows/ci.yml`) automatically verifies Node 20 and N
 
 - **Open-source core (Apache-2.0, free forever):** Local stdio proxy, YAML policy engine, rate/budget caps, TTY approvals, Slack webhook alerts, secret redaction, JSONL audit logs, CSV export.
 - **Future Team / Cloud layer (commercial):** Hosted dashboard, one-click Slack/email approval callbacks, SSO/SAML, team RBAC, tamper-evident compliance exports, anomaly alerts.
+
+## Need help wiring this up for your team?
+
+Using internal MCP servers and want custom policy rules, Slack approval workflows, or a quick deployment? Open an issue on [GitHub](https://github.com/Vivekabhyam/agent-gate/issues) to get in touch.
 
 ## License
 

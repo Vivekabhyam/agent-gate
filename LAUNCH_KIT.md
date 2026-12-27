@@ -34,7 +34,7 @@ git init
 git add .
 git commit -m "feat: initial release of agent-gate v0.1.0"
 git branch -M main
-git remote add origin https://github.com/<YOUR-USERNAME>/agent-gate.git
+git remote add origin https://github.com/Vivekabhyam/agent-gate.git
 git push -u origin main
 ```
 
@@ -51,7 +51,7 @@ npm login
 npm publish --access public
 ```
 
-Now anyone can run `npx agent-gate init` and `npx agent-gate start ...` with zero manual cloning.
+Now anyone can run `npx @vivekabhyam/agent-gate init` and `npx @vivekabhyam/agent-gate start ...` with zero manual cloning.
 
 ---
 
@@ -76,7 +76,7 @@ Embed the GIF right at the top of `README.md`.
 **Body:**
 > I built an open-source, zero-native-dependency stdio proxy that sits between AI agents (Claude Desktop, Cursor, custom MCP clients) and any MCP server.
 >
-> Instead of modifying your MCP servers, you wrap them in `agent-gate start --policy policy.yaml -- <server-cmd>`. It intercepts `tools/call` requests, enforces glob + regex YAML rules (like blocking `DROP`/`DELETE` or capping daily spend), pauses flagged calls for terminal `[y/N]` approval (with auto-deny timeout + optional Slack alerts), and writes secret-redacted JSONL audit logs you can export to CSV.
+> Instead of modifying your MCP servers, you wrap them in `npx @vivekabhyam/agent-gate start --policy policy.yaml -- <server-cmd>`. It intercepts `tools/call` requests, enforces glob + regex YAML rules (like blocking `DROP`/`DELETE` or capping daily spend), pauses flagged calls for terminal `[y/N]` approval (with auto-deny timeout + optional Slack alerts), and writes secret-redacted JSONL audit logs you can export to CSV.
 >
 > All diagnostics stay off `stdout` so JSON-RPC stays clean, and it fails closed on errors or timeouts. Apache-2.0 licensed—would love feedback on rule patterns and workflows you'd want supported next!
 
@@ -90,7 +90,7 @@ Embed the GIF right at the top of `README.md`.
 > - Log every call with automatic secret/PII redaction
 >
 > Zero native deps. Fails closed. Apache-2.0.
-> Repo: https://github.com/<YOUR-USERNAME>/agent-gate
+> Repo: https://github.com/Vivekabhyam/agent-gate
 
 ---
 
